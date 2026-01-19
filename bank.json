@@ -1,0 +1,13 @@
+{
+  "balance_minutes": 20,
+  "tasks": [
+    {
+      "id": 0,
+      "title": "Finish the Task app",
+      "reward_minutes": 20,
+      "completed_at": "2026-01-18T19:49:09.016282",
+      "status": "completed"
+    }
+  ],
+  "gaming_sessions": []
+}
